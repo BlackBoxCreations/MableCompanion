@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "${mod_description}",
+  "authors": [
+    ${mod_authors}
+  ],
+  "contact": {
+    "homepage": "${github_url}",
+    "sources": "${github_url}",
+    "issues": "${github_url}/issues"
+  },
+  "license": "${license}",
+  "icon": "mablecompanion.png",
+  "environment": "*",
+  "depends": {
+    "minecraft": ">=${minecraft_version}"
+  }
+}
